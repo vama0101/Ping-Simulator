@@ -2,8 +2,6 @@
 
 A client/server program that works like the `ping` tool. The client sends 10 `ECHO-REQUEST` messages to the server, measures the round-trip time (RTT) of each reply, and prints loss and RTT statistics at the end. The server drops about 30% of messages on purpose to simulate packet loss on a real network.
 
-I built this for **CSC 138: Computer Network Fundamentals** at Sacramento State (Fall 2026), Programming Assignment 1.
-
 ## Features
 - **TCP sockets** (`AF_INET`, `SOCK_STREAM`)
 - **Multiple clients at once:** the server gives each client its own thread
@@ -19,9 +17,6 @@ I built this for **CSC 138: Computer Network Fundamentals** at Sacramento State 
 | `pingsvr.py` | Server: listens for clients, replies with `ECHO-RESPONSE` or drops the message |
 | `pingcli.py` | Client: sends 10 `ECHO-REQUEST` messages and prints the results |
 
-## Requirements
-- Python 3
-- No extra packages needed (only `socket`, `sys`, `time`, `random`, `threading`)
 
 ## How to Run
 Start the server first, then run the client in another terminal.
